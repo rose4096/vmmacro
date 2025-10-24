@@ -1,0 +1,18 @@
+[package]
+name = "vmmacro"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+proc-macro = true
+
+[dependencies]
+syn = { version = "2.0.103", features = ["full", "extra-traits"] }
+quote = "1.0.40"
+proc-macro2 = "1.0.95"
+
+[workspace]
+members = [
+    "examples/client",
+    "examples/server", "examples/shared",
+]
